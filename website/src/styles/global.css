@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+    --font-display: "Playfair Display", serif;
+    --font-sans: "Open Sans", sans-serif;
+    --font-alex: "Alex Brush", cursive;
+
+    --color-brand-pink: #c5675f;
+    --color-brand-light-pink: #fff1f2;
+    --color-brand-medium-pink: #FFD2CE;
+
+}

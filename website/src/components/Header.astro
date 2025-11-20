@@ -1,0 +1,115 @@
+---
+const currentPath = Astro.url.pathname;
+---
+<header class="text-xl">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <div class="bg-white py-1 px-8 sm:py-2 sm:px-17 rounded-full">
+            <img src="../../public/logo.png" class="w-15"/>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="hidden sm:flex gap-6">
+            <a href="/" class={currentPath === "/" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Home</a>
+            <a href="/services" class={currentPath === "/services" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Services</a>
+            <a href="/book" class={currentPath === "/book" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Booking</a>
+            <a href="/giftCard" class={currentPath === "/giftCard" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Gift Card</a>
+            <a href="/book" class={currentPath === "/book" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Contact</a>
+        </div>
+
+        <a 
+            href="tel:+13184535226" 
+            class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm hover:shadow-md transition-shadow"
+        >
+            <!-- Phone icon -->
+            <svg 
+                class="w-5 h-5" 
+                fill="currentColor" 
+                viewBox="0 0 24 24"
+            >
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+            <!-- Phone number (hidden on mobile) -->
+            <span class="hidden sm:inline font-display">+1 (318) 453-5226</span>
+        </a>
+
+
+        <!-- Mobile Hamburger -->
+        <button
+            id="menu-toggle"
+            class="sm:hidden focus:outline-none"
+            aria-label="Toggle menu"
+        >
+            <!-- Hamburger icon -->
+            <svg 
+                id="icon-hamburger"
+                class="w-6 h-6 text-gray-700 transition-opacity duration-200"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+            >
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+            <!-- X icon -->
+            <svg 
+                id="icon-close"
+                class="w-6 h-6 text-gray-700 hidden transition-opacity duration-200"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+            >
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div 
+        id="mobile-menu" 
+        class="absolute right-1 mt-0 bg-white rounded-lg shadow-lg w-fit overflow-hidden transition-all duration-200 ease-in-out opacity-0 scale-95 pointer-events-none flex flex-col gap-3 p-3"
+    >
+        <a href="/" class={currentPath === "/" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Home</a>
+        <a href="/services" class={currentPath === "/service" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Services</a>
+        <a href="/book" class={currentPath === "/book" ? "text-brand-pink font-semibold":"text-gray-700 hover:text-brand-pink"}>Booking</a>
+    </div>
+</header>
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconHamburger = document.getElementById('icon-hamburger');
+    const iconClose = document.getElementById('icon-close');
+
+    let isOpen = false;
+
+    menuToggle?.addEventListener('click', () => {
+        isOpen = !isOpen;
+
+        if (isOpen) {
+            // Show menu
+            mobileMenu?.classList.remove('opacity-0', 'scale-95', 'pointer-events-none');
+            mobileMenu?.classList.add('opacity-100', 'scale-100');
+             // Switch to X icon
+            iconHamburger?.classList.add('hidden');
+            iconClose?.classList.remove('hidden');
+        }
+        else {
+            // Hide menu
+            mobileMenu?.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+            mobileMenu?.classList.remove('opacity-100', 'scale-100');
+            // Switch to hamburger icon
+            iconHamburger?.classList.remove('hidden');
+            iconClose?.classList.add('hidden');
+        }
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+        if (isOpen && !menuToggle?.contains(e.target as Node) && !mobileMenu?.contains(e.target as Node)) {
+            isOpen = false;
+            mobileMenu?.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+            mobileMenu?.classList.remove('opacity-100', 'scale-100');
+            iconHamburger?.classList.remove('hidden');
+            iconClose?.classList.add('hidden');
+        }
+    });
+</script>
