@@ -3,13 +3,13 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
-	<div class="relative overflow-hidden">
+	<div class="relative overflow-hidden bg-brand-medium-pink">
 		<!-- 1st -->
-		<div class="relative bg-brand-medium-pink pb-24 lg:pb-40 mt-30 md:mt-15 lg:mt-0">
+		<div class="relative pb-10 md:pb-20 mt-30 md:mt-15 lg:mt-0">
 			<div class="max-w-6xl mx-auto px-4 py-8 md:py-0">
 				<div class="flex flex-col md:flex-row items-center justify-between gap-0 md:gap-12">
 					<!-- Left -->
-					<div class="flex-1 text-center md:text-left z-10 md:pl-5 lg:pl-0">
+					<div class="flex-1 text-center md:text-left z-10 md:pl-5 xl:pl-0">
 						<h1 class="text-3xl lg:text-4xl font-bold leading-tight">
 							More than just nails, it's an experience at KV Nail Spa
 						</h1>
@@ -19,7 +19,7 @@ import Layout from '../layouts/Layout.astro';
 					</div>
 					<!-- Right: image -->
 					<div class="flex-1 flex justify-center md:justify-end z-10">
-						<div class="relative w-80 h-110 md:w-100 md:h-130 lg:w-140 lg:h-190">
+						<div class="relative w-90 h-120 md:w-100 md:h-130 lg:w-140 lg:h-190">
 							<img
 								src="image1.png"
 								class="w-full h-full object-cover"
@@ -28,10 +28,16 @@ import Layout from '../layouts/Layout.astro';
 					</div>
 				</div>
 			</div>
-			<div class="absolute bottom-0 left-0 w-full h-20 md:h-32 bg-rose-50 curve-bottom"></div>
+			<!-- Wave divider -->
+			<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] rotate-180">
+				<svg class="relative block w-full h-[60px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+				<path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="fill-brand-light-pink"></path>
+				</svg>
+			</div>
 		</div>
+		
 		<!-- 2nd -->
-		<div class="bg-rose-50 py-12">
+		<div class="bg-brand-light-pink py-12">
 
 		</div>
 	</div>
