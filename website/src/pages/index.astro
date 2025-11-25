@@ -1,10 +1,38 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
-	<h1 >
-		<span class="text-4xl font-alex">Hello</span>
-	</h1>
+	<div class="relative overflow-hidden">
+		<!-- 1st -->
+		<div class="relative bg-brand-medium-pink pb-24 lg:pb-40 mt-30 md:mt-15 lg:mt-0">
+			<div class="max-w-6xl mx-auto px-4 py-8 md:py-0">
+				<div class="flex flex-col md:flex-row items-center justify-between gap-0 md:gap-12">
+					<!-- Left -->
+					<div class="flex-1 text-center md:text-left z-10 md:pl-5 lg:pl-0">
+						<h1 class="text-3xl lg:text-4xl font-bold leading-tight">
+							More than just nails, it's an experience at KV Nail Spa
+						</h1>
+						<a href="/booking" class="border-3 border-white mt-5 inline-block bg-brand-medium-pink-2 text-white px-6 py-3 rounded-lg font-bold uppercase transition-transform duration-300 ease-[cubic-bezier(0.47,2.02,0.31,-0.36)] hover:scale-125 active:scale-125 focus:scale-125">
+							Booking
+						</a>
+					</div>
+					<!-- Right: image -->
+					<div class="flex-1 flex justify-center md:justify-end z-10">
+						<div class="relative w-80 h-110 md:w-100 md:h-130 lg:w-140 lg:h-190">
+							<img
+								src="image1.png"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="absolute bottom-0 left-0 w-full h-20 md:h-32 bg-rose-50 curve-bottom"></div>
+		</div>
+		<!-- 2nd -->
+		<div class="bg-rose-50 py-12">
+
+		</div>
+	</div>
 </Layout>

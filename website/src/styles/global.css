@@ -9,5 +9,10 @@
     --color-brand-pink: #c5675f;
     --color-brand-light-pink: #fff1f2;
     --color-brand-medium-pink: #FFD2CE;
+    --color-brand-medium-pink-2: #FCB8B3;
 
+}
+
+.curve-bottom {
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
