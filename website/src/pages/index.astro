@@ -5,7 +5,7 @@ import Layout from '../layouts/Layout.astro';
 <Layout>
 	<div class="relative overflow-hidden bg-brand-medium-pink">
 		<!-- 1st -->
-		<div class="relative pb-10 md:pb-20 mt-30 md:mt-15 lg:mt-0">
+		<div class="relative pb-10 md:pb-15 mt-30 md:mt-15 lg:mt-0">
 			<div class="max-w-6xl mx-auto px-4 py-8 md:py-0">
 				<div class="flex flex-col md:flex-row items-center justify-between gap-0 md:gap-12">
 					<!-- Left -->
@@ -18,8 +18,8 @@ import Layout from '../layouts/Layout.astro';
 						</a>
 					</div>
 					<!-- Right: image -->
-					<div class="flex-1 flex justify-center md:justify-end z-10">
-						<div class="relative w-90 h-120 md:w-100 md:h-130 lg:w-140 lg:h-190 slide-up-image">
+					<div class="flex-1 flex justify-center md:justify-end">
+						<div class="relative w-90 h-120 md:w-100 md:h-130 lg:w-140 lg:h-190 slide-up-image z-10">
 							<img
 								src="image1.png"
 								class="w-full h-full object-cover"
@@ -31,14 +31,83 @@ import Layout from '../layouts/Layout.astro';
 			<!-- Wave divider -->
 			<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] rotate-180">
 				<svg class="relative block w-full h-[60px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
-					<path class="fill-brand-light-pink" class="fill-brand-light-pink" d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+					<path class="fill-brand-nude" d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
 				</svg>
 			</div>
 		</div>
 		
 		<!-- 2nd -->
-		<div class="bg-brand-light-pink py-12">
-
+		<div class="relative bg-brand-nude py-15">
+			<div class="max-w-6xl mx-auto px-4 pb-15">
+				<div class="flex flex-col md:flex-row items-center justify-between gap-0">
+					<!-- Left: image -->
+					<div class="flex-1 flex justify-center">
+						<div class="relative w-90 md:w-110 lg:w-140 slide-up-image z-10">
+							<img
+								src="image2.png"
+								class="w-full h-full object-cover"
+							/>
+						</div>
+					</div>
+					<!-- Right -->
+					<div class="flex-1 z-10 slide-up-text px-5">
+						<div class="text-4xl lg:text-5xl  font-alex text-center mb-5">About Us</div>
+						<div class="text-justify">
+							Pamper yourself from fingertips to toes at 
+							<span class="text-brand-pink">KV Nail Spa</span>, 
+							your new haven for exceptional 
+							<span class="font-bold">nail care</span> in 
+                    		<span class="font-bold">Bossier City, LA 71111</span>. 
+							Our warm and welcoming atmosphere invites you to relax and unwind, while our skilled and dedicated technicians work their magic. We offer a comprehensive menu of services to cater to your every desire, including classic 
+							<span class="font-bold">manicures</span> and <span class="font-bold">pedicures</span>, trendy <span class="font-bold">gel designs</span>, intricate <span class="font-bold">nail art</span>, and <span class="font-bold">luxurious spa treatments</span>. We use only top-quality products to ensure the health and beauty of your nails. 
+							Ready to relax and recharge? Visit <span class="text-brand-pink">KV Nail Spa</span> and experience the difference! 
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Wave divider -->
+			<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
+				<svg class="relative w-full h-[150px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+				<path class="fill-brand-medium-pink" fill-opacity="1" d="M0,64L60,96C120,128,240,192,360,202.7C480,213,600,171,720,176C840,181,960,235,1080,213.3C1200,192,1320,96,1380,48L1440,0L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path>
+				</svg>
+			</div>
 		</div>
+
+		<!-- 3rd -->
+		<div class="relative bg-brand-medium-pink pt-5 pb-15">
+			<div class="max-w-6xl mx-auto px-4 pb-15">
+				<div class="flex justify-center items-center gap-3 md:gap-10 mb-15">
+					<img class="w-[72px] h-[29px]" src="service-icon-1.png"/>
+					<span class="text-4xl lg:text-5xl font-alex">Our Services</span>
+					<img class="w-[72px] h-[29px]" src="service-icon-2.png"/>
+				</div>
+
+				<div class="font-risque grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+					<div class="flex flex-col items-center gap-3">
+						<img class="w-70 h-70" src="image7.png"/>
+						<a href="/services" class="bg-brand-nude px-6 py-3 text-3xl w-fit hover:text-brand-medium-pink-2">Manicures</a>
+					</div>
+					<div class="flex flex-col items-center gap-3">
+						<img class="w-70 h-70" src="image4.png"/>
+						<a href="/services" class="bg-brand-nude px-6 py-3 text-3xl w-fit hover:text-brand-medium-pink-2">Pedicures</a>
+					</div>
+					<div class="flex flex-col items-center gap-3">
+						<img class="w-70 h-70" src="image8.png"/>
+						<a href="/services" class="bg-brand-nude px-6 py-3 text-3xl w-fit hover:text-brand-medium-pink-2">Nail Services</a>
+					</div>
+					<div class="flex flex-col items-center gap-3">
+						<img class="w-70 h-70" src="image6.png"/>
+						<a href="/services" class="bg-brand-nude px-6 py-3 text-3xl w-fit hover:text-brand-medium-pink-2">Waxing</a>
+					</div>
+				</div>
+			</div>
+			<!-- Wave divider -->
+			<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] rotate-180">
+				<svg class="relative block w-full h-[60px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+					<path class="fill-white" d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+				</svg>
+			</div>
+		</div>
+
 	</div>
 </Layout>
